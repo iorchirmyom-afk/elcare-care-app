@@ -15,9 +15,7 @@ tsconfig.tsbuildinfo
 **/tsconfig.tsbuildinfo
 
 # Environment files — NEVER commit secrets
-.env.local
 .env.*.local
-.env
 scripts/deploy/.env.deploy
 .stellar/
 scripts/deploy/.stellar/
@@ -37,7 +35,6 @@ frontend/elcarehub-app/playwright-report-live/
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 
 # WASM / build outputs
@@ -104,3 +101,7 @@ coverage/
 /sbom-*.cdx.json
 /sbom-*.meta.json
 /cargo-metadata.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
